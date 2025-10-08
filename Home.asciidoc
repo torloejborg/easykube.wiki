@@ -1,4 +1,4 @@
-include::_links.adoc[]
+include::_links.adoc.asciidoc[]
 = Easykube documentaion site
 
 Welcome!
