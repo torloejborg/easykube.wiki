@@ -1,9 +1,0 @@
-include::_links.adoc.asciidoc[]
-= Easykube documentaion site
-
-Welcome!
-
-These pages contain more detailed information about easykube.
-
-If you want to know why easykube exists and what is's all about, read the {link-rationale} page.
-New uses should catch up with the installation page

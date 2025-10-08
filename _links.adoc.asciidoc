@@ -1,8 +1,0 @@
-// Shared navigation links for the GitHub Wiki
-// Usage: include::_links.adoc[]
-
-:link-home: link:Home[🏠 Home]
-:link-addons: link:Addons[🧰 Addons]
-:link-config: link:Configuration[⚙️ Configuration]
-:link-install: link:Install[❗ Install]
-:link-rationale: link:Rationale[📘 Rationale]
